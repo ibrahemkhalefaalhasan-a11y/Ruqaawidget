@@ -18,7 +18,7 @@ jobs:
         with:
           gradle-version: '8.7'
       - name: Download Ruqaa font
-        run: curl -fsSL -o app/src/main/assets/aref_ruqaa.ttf https://raw.githubusercontent.com/google/fonts/main/ofl/arefruqaa/ArefRuqaa-Regular.ttf
+        run: curl --create-dirs -fsSL -o app/src/main/assets/aref_ruqaa.ttf https://raw.githubusercontent.com/google/fonts/main/ofl/arefruqaa/ArefRuqaa-Regular.ttf
       - run: gradle assembleDebug
       - name: Publish APK
         env:
